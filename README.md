@@ -1,6 +1,8 @@
 # Iberdrola Bill Anonymizer
 
-CLI tool that **permanently removes personal data** from Iberdrola electricity bills (PDF format).  
+[Iberdrola](https://www.iberdrola.es) is one of Spain's largest electricity providers, supplying millions of residential and business customers. Their monthly bills (delivered as PDFs) contain a significant amount of personal data: full name, home address, NIF/NIE, bank account (IBAN), CUPS supply-point identifier, contract numbers, and more.
+
+This CLI tool **permanently removes that personal data** from Iberdrola electricity bills (PDF format), making them safe to share — for example when claiming a housing benefit, proving residency, or filing an expense report.  
 It uses [PyMuPDF](https://pymupdf.readthedocs.io/) to perform **real redaction**: the underlying text glyphs are deleted from the content stream — not just painted over — so the data cannot be recovered by copying, selecting or inspecting the PDF structure.
 
 ## What is redacted
