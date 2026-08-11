@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS metadata
+.DS_Store
+
+# Anonymised output files (may contain original filenames with contract numbers)
+anonymised/
+example_output/
+
+# Temporary inspection files
+*.report.json
+*_page*.png
